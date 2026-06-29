@@ -1,0 +1,8 @@
+{
+  "name": "Iron Pulse Fitness",
+  "description": "A modern, mobile-responsive single-page static website for a fitness gym, built with HTML, CSS, and Vanilla JS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

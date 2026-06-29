@@ -1,0 +1,16 @@
+{
+  "name": "Iron Pulse Fitness",
+  "short_name": "Iron Pulse",
+  "description": "Transform your body, transform your life. Join the best gym with expert trainers, modern equipment, and flexible timings.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D0D0D",
+  "theme_color": "#E53935",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
